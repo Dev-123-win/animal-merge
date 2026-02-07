@@ -1,0 +1,91 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    
+    <!-- Lucky Wheel Popup Screen -->
+    <ui:VisualElement name="lucky-wheel-screen" class="screen-container popup-overlay">
+        
+        <!-- Popup Panel -->
+        <ui:VisualElement name="popup-panel" class="popup-panel large-popup">
+            
+            <!-- Header -->
+            <ui:VisualElement name="header" class="popup-header">
+                <ui:Label name="title" text="🎰 Lucky Wheel" class="popup-title" />
+                <ui:Button name="close-btn" class="close-btn icon-btn">
+                    <ui:Label text="✕" />
+                </ui:Button>
+            </ui:VisualElement>
+            
+            <!-- Wheel Container -->
+            <ui:VisualElement name="wheel-container" class="wheel-container">
+                
+                <!-- Wheel Background -->
+                <ui:VisualElement name="wheel-bg" class="wheel-bg">
+                    
+                    <!-- Wheel -->
+                    <ui:VisualElement name="wheel" class="wheel">
+                        <!-- Wheel segments rendered dynamically -->
+                    </ui:VisualElement>
+                    
+                    <!-- Center Pin -->
+                    <ui:VisualElement name="wheel-center" class="wheel-center">
+                        <ui:Label text="🎯" class="wheel-center-icon" />
+                    </ui:VisualElement>
+                    
+                </ui:VisualElement>
+                
+                <!-- Pointer -->
+                <ui:VisualElement name="pointer" class="wheel-pointer">
+                    <ui:Label text="▼" class="pointer-icon" />
+                </ui:VisualElement>
+                
+            </ui:VisualElement>
+            
+            <!-- Spin Info -->
+            <ui:VisualElement name="spin-info" class="spin-info">
+                <ui:Label name="spins-remaining" text="Free spins: 1" class="spins-label" />
+            </ui:VisualElement>
+            
+            <!-- Spin Buttons -->
+            <ui:VisualElement name="spin-buttons" class="spin-buttons">
+                
+                <!-- Free Spin -->
+                <ui:Button name="spin-free-btn" class="spin-btn free-spin">
+                    <ui:VisualElement class="btn-content">
+                        <ui:Label text="🎁" class="btn-icon" />
+                        <ui:Label text="FREE SPIN" class="btn-text" />
+                    </ui:VisualElement>
+                </ui:Button>
+                
+                <!-- Ad Spin -->
+                <ui:Button name="spin-ad-btn" class="spin-btn ad-spin">
+                    <ui:VisualElement class="btn-content">
+                        <ui:Label text="▶" class="btn-icon" />
+                        <ui:Label text="WATCH AD" class="btn-text" />
+                        <ui:Label name="ad-spins-count" text="(3 left)" class="btn-subtext" />
+                    </ui:VisualElement>
+                </ui:Button>
+                
+                <!-- Gem Spin -->
+                <ui:Button name="spin-gems-btn" class="spin-btn gem-spin">
+                    <ui:VisualElement class="btn-content">
+                        <ui:Label text="💎" class="btn-icon" />
+                        <ui:Label text="50 GEMS" class="btn-text" />
+                    </ui:VisualElement>
+                </ui:Button>
+                
+            </ui:VisualElement>
+            
+            <!-- Result Display (hidden initially) -->
+            <ui:VisualElement name="result-panel" class="result-panel hidden">
+                <ui:Label name="result-title" text="You Won!" class="result-title" />
+                <ui:VisualElement name="result-reward" class="result-reward">
+                    <ui:Label name="reward-icon" text="💎" class="reward-icon-large" />
+                    <ui:Label name="reward-amount" text="100" class="reward-amount-large" />
+                </ui:VisualElement>
+                <ui:Button name="claim-btn" text="CLAIM" class="primary-btn claim-btn" />
+            </ui:VisualElement>
+            
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

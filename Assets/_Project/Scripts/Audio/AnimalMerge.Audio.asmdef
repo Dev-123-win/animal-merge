@@ -1,0 +1,16 @@
+{
+    "name": "AnimalMerge.Audio",
+    "rootNamespace": "AnimalMerge.Audio",
+    "references": [
+        "AnimalMerge.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

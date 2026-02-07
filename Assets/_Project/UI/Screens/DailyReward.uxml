@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="daily-reward-popup" class="overlay" style="display: none;">
+        
+        <ui:VisualElement class="panel" style="width: 380px; align-items: center;">
+            
+            <ui:Label text="Daily Rewards" class="title" style="margin-bottom: 8px;"/>
+            <ui:Label text="Come back every day for rewards!" class="text-muted" style="margin-bottom: 24px;"/>
+            
+            <!-- Reward Days Grid -->
+            <ui:VisualElement name="days-container" style="flex-direction: row; flex-wrap: wrap; justify-content: center; margin-bottom: 24px;">
+                
+                <!-- Day 1-7 (populated via code, template below) -->
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 1" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #A855F7; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="50" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 2" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #EF4444; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="3" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 3" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #A855F7; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="75" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 4" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #FBBF24; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="x2" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 5" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #A855F7; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="100" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day" style="width: 70px; height: 90px; margin: 4px; background-color: rgba(0,0,0,0.3); border-radius: 8px; align-items: center; justify-content: center;">
+                    <ui:Label text="Day 6" style="font-size: 10px; color: #94A3B8;"/>
+                    <ui:VisualElement style="width: 40px; height: 40px; background-color: #22C55E; border-radius: 8px; margin: 4px;"/>
+                    <ui:Label text="x3" style="font-size: 12px; color: white;"/>
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="reward-day reward-day-mega" style="width: 100px; height: 100px; margin: 4px; background-color: rgba(255,215,0,0.2); border-radius: 12px; align-items: center; justify-content: center; border-width: 2px; border-color: #FFD700;">
+                    <ui:Label text="Day 7" style="font-size: 12px; color: #FFD700;"/>
+                    <ui:VisualElement style="width: 50px; height: 50px; background-color: #FFD700; border-radius: 12px; margin: 4px;"/>
+                    <ui:Label text="200" style="font-size: 14px; color: #FFD700; -unity-font-style: bold;"/>
+                </ui:VisualElement>
+                
+            </ui:VisualElement>
+            
+            <!-- Claim Button -->
+            <ui:Button name="claim-button" text="CLAIM REWARD" class="btn btn-success btn-large" style="width: 100%; margin-bottom: 12px;"/>
+            
+            <!-- Timer (when not claimable) -->
+            <ui:Label name="timer-label" text="Next reward in: 23:45:12" class="text-muted" style="display: none;"/>
+            
+            <!-- Close Button -->
+            <ui:Button name="close-button" text="Close" class="btn btn-ghost"/>
+            
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

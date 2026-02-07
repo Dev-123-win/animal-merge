@@ -1,0 +1,134 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    
+    <!-- Quests Screen -->
+    <ui:VisualElement name="quests-screen" class="screen-container">
+        
+        <!-- Header -->
+        <ui:VisualElement name="header" class="screen-header">
+            <ui:Button name="back-btn" class="back-btn icon-btn">
+                <ui:Label text="←" />
+            </ui:Button>
+            <ui:Label text="📋 Quests" class="header-title" />
+            <ui:VisualElement class="header-spacer" />
+        </ui:VisualElement>
+        
+        <!-- Tab Bar -->
+        <ui:VisualElement name="tab-bar" class="tab-bar">
+            <ui:Button name="daily-tab" text="Daily" class="tab-btn active" />
+            <ui:Button name="weekly-tab" text="Weekly" class="tab-btn" />
+        </ui:VisualElement>
+        
+        <!-- Quest Timer -->
+        <ui:VisualElement name="timer-bar" class="timer-bar">
+            <ui:Label text="⏰" class="timer-icon" />
+            <ui:Label name="refresh-timer" text="Resets in: 12:34:56" class="timer-text" />
+        </ui:VisualElement>
+        
+        <!-- Quest List Container -->
+        <ui:ScrollView name="quest-scroll" class="quest-scroll">
+            
+            <!-- Daily Quests Section -->
+            <ui:VisualElement name="daily-quests" class="quest-section">
+                
+                <!-- Quest Card Template (repeated for each quest) -->
+                <ui:VisualElement name="quest-card-1" class="quest-card">
+                    <ui:VisualElement class="quest-icon-container">
+                        <ui:Label name="quest-icon" text="🎯" class="quest-icon" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-info">
+                        <ui:Label name="quest-title" text="Merge Maven" class="quest-title" />
+                        <ui:Label name="quest-desc" text="Perform 10 merges" class="quest-desc" />
+                        <ui:VisualElement class="quest-progress-container">
+                            <ui:VisualElement name="quest-progress-bar" class="quest-progress-bar">
+                                <ui:VisualElement name="quest-progress-fill" class="quest-progress-fill" style="width: 60%;" />
+                            </ui:VisualElement>
+                            <ui:Label name="quest-progress-text" text="6/10" class="quest-progress-text" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-reward-container">
+                        <ui:Button name="quest-claim-btn" class="quest-claim-btn disabled">
+                            <ui:Label text="💎" class="reward-icon" />
+                            <ui:Label name="reward-amount" text="50" class="reward-amount" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                
+                <ui:VisualElement name="quest-card-2" class="quest-card">
+                    <ui:VisualElement class="quest-icon-container">
+                        <ui:Label name="quest-icon" text="⭐" class="quest-icon" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-info">
+                        <ui:Label name="quest-title" text="Star Collector" class="quest-title" />
+                        <ui:Label name="quest-desc" text="Earn 5 stars" class="quest-desc" />
+                        <ui:VisualElement class="quest-progress-container">
+                            <ui:VisualElement name="quest-progress-bar" class="quest-progress-bar">
+                                <ui:VisualElement name="quest-progress-fill" class="quest-progress-fill" style="width: 100%;" />
+                            </ui:VisualElement>
+                            <ui:Label name="quest-progress-text" text="5/5" class="quest-progress-text" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-reward-container">
+                        <ui:Button name="quest-claim-btn" class="quest-claim-btn ready">
+                            <ui:Label text="CLAIM" class="claim-text" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                
+                <ui:VisualElement name="quest-card-3" class="quest-card claimed">
+                    <ui:VisualElement class="quest-icon-container">
+                        <ui:Label name="quest-icon" text="✓" class="quest-icon claimed" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-info">
+                        <ui:Label name="quest-title" text="Level Crusher" class="quest-title claimed" />
+                        <ui:Label name="quest-desc" text="Complete 3 levels" class="quest-desc" />
+                        <ui:Label text="Completed!" class="quest-completed" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-reward-container">
+                        <ui:VisualElement class="quest-claimed-badge">
+                            <ui:Label text="✓" class="claimed-check" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                
+            </ui:VisualElement>
+            
+            <!-- Weekly Quests Section (hidden by default) -->
+            <ui:VisualElement name="weekly-quests" class="quest-section hidden">
+                
+                <ui:VisualElement name="weekly-quest-card" class="quest-card weekly">
+                    <ui:VisualElement class="quest-icon-container large">
+                        <ui:Label name="quest-icon" text="🏆" class="quest-icon large" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-info">
+                        <ui:Label name="quest-title" text="Weekly Merger" class="quest-title" />
+                        <ui:Label name="quest-desc" text="Perform 100 merges this week" class="quest-desc" />
+                        <ui:VisualElement class="quest-progress-container">
+                            <ui:VisualElement name="quest-progress-bar" class="quest-progress-bar large">
+                                <ui:VisualElement name="quest-progress-fill" class="quest-progress-fill" style="width: 45%;" />
+                            </ui:VisualElement>
+                            <ui:Label name="quest-progress-text" text="45/100" class="quest-progress-text" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="quest-reward-container">
+                        <ui:Button name="quest-claim-btn" class="quest-claim-btn disabled weekly">
+                            <ui:Label text="💎" class="reward-icon" />
+                            <ui:Label name="reward-amount" text="500" class="reward-amount" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                
+            </ui:VisualElement>
+            
+        </ui:ScrollView>
+        
+        <!-- Claim All Button (if multiple ready) -->
+        <ui:VisualElement name="claim-all-container" class="claim-all-container hidden">
+            <ui:Button name="claim-all-btn" class="primary-btn claim-all-btn">
+                <ui:Label text="CLAIM ALL" class="btn-text" />
+                <ui:Label name="claim-all-amount" text="(+150 💎)" class="btn-subtext" />
+            </ui:Button>
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

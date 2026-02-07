@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <ui:Template name="CurrencyDisplay" src="Components/CurrencyDisplay.uxml"/>
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="home-screen" class="screen" style="justify-content: space-between;">
+        
+        <!-- Top Bar -->
+        <ui:VisualElement name="top-bar" class="top-bar">
+            <ui:VisualElement name="lives-container" class="currency-display">
+                <ui:VisualElement name="lives-icon" class="currency-icon" style="background-color: #EF4444;"/>
+                <ui:Label name="lives-label" text="5/5" class="currency-value"/>
+                <ui:Label name="lives-timer-label" text="Full" class="text-muted" style="margin-left: 8px;"/>
+            </ui:VisualElement>
+            
+            <ui:VisualElement name="gems-container" class="currency-display">
+                <ui:VisualElement name="gems-icon" class="currency-icon" style="background-color: #A855F7;"/>
+                <ui:Label name="gems-label" text="0" class="currency-value"/>
+            </ui:VisualElement>
+            
+            <ui:Button name="settings-button" class="btn-icon" text="⚙️"/>
+        </ui:VisualElement>
+        
+        <!-- Center Content -->
+        <ui:VisualElement name="center-content" style="flex-grow: 1; justify-content: center; align-items: center;">
+            <ui:Label name="game-title" text="Animal Merge" class="title" style="font-size: 48px; margin-bottom: 16px;"/>
+            <ui:Label name="level-label" text="Level 1" class="subtitle" style="font-size: 24px;"/>
+        </ui:VisualElement>
+        
+        <!-- Play Button -->
+        <ui:VisualElement name="play-section" style="align-items: center; margin-bottom: 40px;">
+            <ui:Button name="play-button" text="PLAY" class="btn btn-primary btn-large" 
+                       style="width: 200px; font-size: 28px;"/>
+        </ui:VisualElement>
+        
+        <!-- Bottom Navigation -->
+        <ui:VisualElement name="bottom-nav" style="flex-direction: row; justify-content: space-around; padding: 16px; background-color: rgba(0,0,0,0.5);">
+            <ui:Button name="daily-reward-button" class="btn-icon" style="width: 64px; height: 64px;">
+                <ui:Label text="🎁" style="font-size: 32px;"/>
+            </ui:Button>
+            <ui:Button name="collection-button" class="btn-icon" style="width: 64px; height: 64px;">
+                <ui:Label text="📚" style="font-size: 32px;"/>
+            </ui:Button>
+            <ui:Button name="shop-button" class="btn-icon" style="width: 64px; height: 64px;">
+                <ui:Label text="🛒" style="font-size: 32px;"/>
+            </ui:Button>
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

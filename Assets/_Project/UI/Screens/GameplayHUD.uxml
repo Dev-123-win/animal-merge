@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="gameplay-hud" class="screen" style="justify-content: space-between;">
+        
+        <!-- Top Bar -->
+        <ui:VisualElement name="top-bar" class="top-bar">
+            <ui:Button name="pause-button" class="btn-icon" text="⏸️"/>
+            
+            <ui:VisualElement style="align-items: center;">
+                <ui:Label name="level-label" text="Level 1" class="title" style="font-size: 18px;"/>
+            </ui:VisualElement>
+            
+            <ui:VisualElement name="moves-container" style="align-items: center;">
+                <ui:Label text="Moves" class="text-muted" style="font-size: 12px;"/>
+                <ui:Label name="moves-label" text="20" style="font-size: 28px; color: white; -unity-font-style: bold;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        
+        <!-- Goals Section -->
+        <ui:VisualElement name="goals-section" style="padding: 8px 16px;">
+            <ui:VisualElement name="goals-container" class="goals-container"/>
+        </ui:VisualElement>
+        
+        <!-- Score Display -->
+        <ui:VisualElement name="score-section" style="position: absolute; top: 80px; right: 16px; align-items: flex-end;">
+            <ui:Label text="Score" class="text-muted" style="font-size: 12px;"/>
+            <ui:Label name="score-label" text="0" style="font-size: 20px; color: #FFD700;"/>
+        </ui:VisualElement>
+        
+        <!-- Game Area (Grid goes here via code) -->
+        <ui:VisualElement name="game-area" style="flex-grow: 1;"/>
+        
+        <!-- Combo Display -->
+        <ui:VisualElement name="combo-container" class="combo-container" style="display: none;">
+            <ui:Label name="combo-label" class="combo-label" text="COMBO!"/>
+        </ui:VisualElement>
+        
+        <!-- Powerups Section -->
+        <ui:VisualElement name="powerups-container" class="powerups-container">
+            <ui:Button name="hammer-button" class="powerup-btn">
+                <ui:Label text="🔨" style="font-size: 24px;"/>
+                <ui:Label name="hammer-count" text="3" class="powerup-count"/>
+            </ui:Button>
+            <ui:Button name="shuffle-button" class="powerup-btn">
+                <ui:Label text="🔀" style="font-size: 24px;"/>
+                <ui:Label name="shuffle-count" text="2" class="powerup-count"/>
+            </ui:Button>
+            <ui:Button name="undo-button" class="powerup-btn">
+                <ui:Label text="↩️" style="font-size: 24px;"/>
+                <ui:Label name="undo-count" text="5" class="powerup-count"/>
+            </ui:Button>
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

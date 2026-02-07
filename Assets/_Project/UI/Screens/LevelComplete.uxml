@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="level-complete-screen" class="overlay">
+        
+        <ui:VisualElement name="panel" class="panel" style="width: 350px; align-items: center;">
+            
+            <ui:Label name="title" text="LEVEL COMPLETE!" class="title" style="color: #4ADE80; margin-bottom: 24px;"/>
+            
+            <ui:Label name="level-label" text="Level 1" class="subtitle"/>
+            
+            <!-- Stars -->
+            <ui:VisualElement name="stars-container" class="stars-container">
+                <ui:VisualElement name="star-1" class="star"/>
+                <ui:VisualElement name="star-2" class="star"/>
+                <ui:VisualElement name="star-3" class="star"/>
+            </ui:VisualElement>
+            
+            <!-- Stats -->
+            <ui:VisualElement style="width: 100%; margin: 16px 0;">
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-bottom: 8px;">
+                    <ui:Label text="Score" class="text"/>
+                    <ui:Label name="score-label" text="0" class="text-gold"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-bottom: 8px;">
+                    <ui:Label text="Moves Remaining" class="text"/>
+                    <ui:Label name="moves-label" text="0" class="text"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between;">
+                    <ui:Label text="Gems Earned" class="text"/>
+                    <ui:Label name="gems-label" text="+0" class="text-gold"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <!-- Buttons -->
+            <ui:Button name="next-button" text="NEXT LEVEL" class="btn btn-success btn-large" style="width: 100%; margin-bottom: 12px;"/>
+            <ui:Button name="double-reward-button" text="📺 DOUBLE REWARDS" class="btn btn-primary" style="width: 100%; margin-bottom: 12px;"/>
+            
+            <ui:VisualElement style="flex-direction: row; width: 100%; justify-content: space-between;">
+                <ui:Button name="replay-button" text="Replay" class="btn btn-ghost" style="flex-grow: 1; margin-right: 8px;"/>
+                <ui:Button name="home-button" text="Home" class="btn btn-ghost" style="flex-grow: 1;"/>
+            </ui:VisualElement>
+            
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

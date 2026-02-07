@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="shop-screen" class="screen">
+        
+        <!-- Header -->
+        <ui:VisualElement style="flex-direction: row; align-items: center; padding: 16px; background-color: rgba(0,0,0,0.5);">
+            <ui:Button name="back-button" text="←" class="btn-icon"/>
+            <ui:Label text="Shop" class="title" style="margin-left: 16px; flex-grow: 1;"/>
+            <ui:VisualElement class="currency-display">
+                <ui:VisualElement style="width: 20px; height: 20px; background-color: #A855F7; border-radius: 10px; margin-right: 8px;"/>
+                <ui:Label name="current-gems" text="0" class="currency-value"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        
+        <!-- Content -->
+        <ui:ScrollView style="flex-grow: 1; padding: 16px;">
+            
+            <!-- Gems Section -->
+            <ui:Label text="💎 Gem Packs" class="subtitle" style="margin-bottom: 12px;"/>
+            <ui:ScrollView name="gems-section" mode="Horizontal" style="height: 180px; margin-bottom: 24px;">
+                <!-- Populated via code -->
+            </ui:ScrollView>
+            
+            <!-- Special Offers -->
+            <ui:Label text="⭐ Special Offers" class="subtitle" style="margin-bottom: 12px;"/>
+            <ui:ScrollView name="special-section" mode="Horizontal" style="height: 180px; margin-bottom: 24px;">
+                <!-- Populated via code -->
+            </ui:ScrollView>
+            
+            <!-- Powerups Section -->
+            <ui:Label text="⚡ Powerups" class="subtitle" style="margin-bottom: 12px;"/>
+            <ui:ScrollView name="powerups-section" mode="Horizontal" style="height: 180px;">
+                <!-- Populated via code -->
+            </ui:ScrollView>
+            
+        </ui:ScrollView>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

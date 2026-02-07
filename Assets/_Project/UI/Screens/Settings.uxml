@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="settings-screen" class="screen">
+        
+        <!-- Header -->
+        <ui:VisualElement style="flex-direction: row; align-items: center; padding: 16px; background-color: rgba(0,0,0,0.5);">
+            <ui:Button name="back-button" text="←" class="btn-icon"/>
+            <ui:Label text="Settings" class="title" style="margin-left: 16px;"/>
+        </ui:VisualElement>
+        
+        <!-- Scroll Content -->
+        <ui:ScrollView style="flex-grow: 1; padding: 16px;">
+            
+            <!-- Audio Section -->
+            <ui:VisualElement class="card">
+                <ui:Label text="Audio" class="subtitle"/>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 16px;">
+                    <ui:Label text="Master Volume" class="text"/>
+                    <ui:Slider name="master-volume-slider" value="1" low-value="0" high-value="1" style="width: 150px;"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 12px;">
+                    <ui:Label text="Music" class="text"/>
+                    <ui:Toggle name="music-toggle" value="true"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 8px;">
+                    <ui:Slider name="music-volume-slider" value="0.7" low-value="0" high-value="1" style="flex-grow: 1;"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 12px;">
+                    <ui:Label text="Sound Effects" class="text"/>
+                    <ui:Toggle name="sfx-toggle" value="true"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 8px;">
+                    <ui:Slider name="sfx-volume-slider" value="1" low-value="0" high-value="1" style="flex-grow: 1;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <!-- Controls Section -->
+            <ui:VisualElement class="card">
+                <ui:Label text="Controls" class="subtitle"/>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 16px;">
+                    <ui:Label text="Vibration" class="text"/>
+                    <ui:Toggle name="vibrate-toggle" value="true"/>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 12px;">
+                    <ui:Label text="Left-handed Mode" class="text"/>
+                    <ui:Toggle name="left-handed-toggle" value="false"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <!-- Account Section -->
+            <ui:VisualElement class="card">
+                <ui:Label text="Account" class="subtitle"/>
+                <ui:Label name="player-id-label" text="ID: Guest" class="text-muted" style="margin-top: 8px;"/>
+                <ui:Button name="login-button" text="Sign In" class="btn btn-primary" style="margin-top: 12px;"/>
+                <ui:Button name="logout-button" text="Sign Out" class="btn btn-ghost" style="margin-top: 8px; display: none;"/>
+            </ui:VisualElement>
+            
+            <!-- Data Section -->
+            <ui:VisualElement class="card">
+                <ui:Label text="Data" class="subtitle"/>
+                <ui:Button name="restore-purchases-button" text="Restore Purchases" class="btn btn-secondary" style="margin-top: 12px;"/>
+                <ui:Button name="reset-progress-button" text="Reset Progress" class="btn btn-danger" style="margin-top: 12px;"/>
+            </ui:VisualElement>
+            
+            <!-- Info Section -->
+            <ui:VisualElement class="card">
+                <ui:Label text="About" class="subtitle"/>
+                <ui:Label name="version-label" text="Version 1.0.0" class="text-muted" style="margin-top: 8px;"/>
+                <ui:VisualElement style="flex-direction: row; margin-top: 12px;">
+                    <ui:Button name="privacy-button" text="Privacy" class="btn btn-ghost" style="flex-grow: 1; margin-right: 8px;"/>
+                    <ui:Button name="terms-button" text="Terms" class="btn btn-ghost" style="flex-grow: 1; margin-right: 8px;"/>
+                    <ui:Button name="support-button" text="Support" class="btn btn-ghost" style="flex-grow: 1;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+        </ui:ScrollView>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

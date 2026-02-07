@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="level-fail-screen" class="overlay">
+        
+        <ui:VisualElement name="panel" class="panel" style="width: 350px; align-items: center;">
+            
+            <ui:Label name="title" text="LEVEL FAILED" class="title" style="color: #EF4444; margin-bottom: 16px;"/>
+            
+            <ui:Label name="level-label" text="Level 1" class="subtitle"/>
+            <ui:Label name="fail-reason-label" text="Out of Moves!" class="text" style="color: #F87171; margin-bottom: 16px;"/>
+            
+            <!-- Progress -->
+            <ui:VisualElement style="width: 100%; margin-bottom: 24px;">
+                <ui:Label name="progress-label" text="75% Complete" class="text" style="margin-bottom: 8px;"/>
+                <ui:ProgressBar name="progress-bar" value="75" class="progress-bar"/>
+            </ui:VisualElement>
+            
+            <!-- Buttons -->
+            <ui:Button name="retry-button" text="TRY AGAIN" class="btn btn-primary btn-large" style="width: 100%; margin-bottom: 12px;"/>
+            <ui:Button name="continue-button" text="📺 CONTINUE (+5 Moves)" class="btn btn-success" style="width: 100%; margin-bottom: 12px;"/>
+            <ui:Button name="add-moves-button" text="📺 +5 MOVES" class="btn btn-secondary" style="width: 100%; margin-bottom: 12px; display: none;"/>
+            <ui:Button name="home-button" text="Home" class="btn btn-ghost" style="width: 100%;"/>
+            
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

@@ -1,0 +1,533 @@
+/* ============================================================================
+   ANIMAL MERGE: GLOBAL STYLES
+   AAA-Quality Production Stylesheet
+   ============================================================================ */
+
+/* ============================================================================
+   CSS Variables / Root
+   ============================================================================ */
+:root {
+    /* Colors - Primary Palette */
+    --color-primary: #6C63FF;
+    --color-primary-dark: #5046E5;
+    --color-secondary: #FF6B9D;
+    --color-accent: #00D9FF;
+    
+    /* Colors - Semantic */
+    --color-success: #4ADE80;
+    --color-warning: #FBBF24;
+    --color-danger: #F87171;
+    --color-info: #60A5FA;
+    
+    /* Colors - Neutrals */
+    --color-bg-dark: #0F172A;
+    --color-bg-medium: #1E293B;
+    --color-bg-light: #334155;
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #94A3B8;
+    --color-text-muted: #64748B;
+    
+    /* Colors - Game Specific */
+    --color-gold: #FFD700;
+    --color-purple: #A855F7;
+    --color-green: #22C55E;
+    --color-red: #EF4444;
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+    
+    /* Font Sizes */
+    --font-xs: 12px;
+    --font-sm: 14px;
+    --font-md: 16px;
+    --font-lg: 20px;
+    --font-xl: 24px;
+    --font-2xl: 32px;
+    --font-3xl: 48px;
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.4);
+    
+    /* Transitions */
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* ============================================================================
+   Base Styles
+   ============================================================================ */
+.screen {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: var(--color-bg-dark);
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.panel {
+    background-color: var(--color-bg-medium);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+/* ============================================================================
+   Typography
+   ============================================================================ */
+.title {
+    font-size: var(--font-2xl);
+    color: var(--color-text-primary);
+    -unity-font-style: bold;
+    margin-bottom: var(--spacing-md);
+}
+
+.subtitle {
+    font-size: var(--font-lg);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.text {
+    font-size: var(--font-md);
+    color: var(--color-text-primary);
+}
+
+.text-muted {
+    font-size: var(--font-sm);
+    color: var(--color-text-muted);
+}
+
+.text-gold {
+    color: var(--color-gold);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.text-danger {
+    color: var(--color-danger);
+}
+
+/* ============================================================================
+   Buttons
+   ============================================================================ */
+.btn {
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md) var(--spacing-xl);
+    font-size: var(--font-md);
+    -unity-font-style: bold;
+    border-width: 0;
+    transition: scale var(--transition-fast), opacity var(--transition-fast);
+}
+
+.btn:hover {
+    scale: 1.05 1.05;
+}
+
+.btn:active {
+    scale: 0.95 0.95;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-text-primary);
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-text-primary);
+}
+
+.btn-success {
+    background-color: var(--color-success);
+    color: var(--color-bg-dark);
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-text-primary);
+}
+
+.btn-ghost {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-width: 2px;
+    border-color: var(--color-primary);
+}
+
+.btn-icon {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border-radius: var(--radius-full);
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-large {
+    padding: var(--spacing-lg) var(--spacing-2xl);
+    font-size: var(--font-lg);
+    border-radius: var(--radius-xl);
+}
+
+/* ============================================================================
+   Cards
+   ============================================================================ */
+.card {
+    background-color: var(--color-bg-medium);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.card-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-sm);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--color-bg-light);
+}
+
+.card-body {
+    flex-grow: 1;
+}
+
+.card-footer {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-sm);
+    border-top-width: 1px;
+    border-top-color: var(--color-bg-light);
+}
+
+/* ============================================================================
+   Forms
+   ============================================================================ */
+.slider {
+    margin-bottom: var(--spacing-md);
+}
+
+.slider .unity-slider__tracker {
+    height: 8px;
+    background-color: var(--color-bg-light);
+    border-radius: var(--radius-full);
+}
+
+.slider .unity-slider__dragger {
+    width: 24px;
+    height: 24px;
+    background-color: var(--color-primary);
+    border-radius: var(--radius-full);
+    border-width: 0;
+    margin-top: -8px;
+}
+
+.toggle {
+    flex-direction: row;
+    align-items: center;
+}
+
+.toggle .unity-toggle__checkmark {
+    width: 48px;
+    height: 28px;
+    background-color: var(--color-bg-light);
+    border-radius: var(--radius-full);
+    border-width: 0;
+}
+
+.toggle:checked .unity-toggle__checkmark {
+    background-color: var(--color-success);
+}
+
+/* ============================================================================
+   Progress Bars
+   ============================================================================ */
+.progress-bar {
+    height: 20px;
+    background-color: var(--color-bg-light);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.progress-bar .unity-progress-bar__progress {
+    background-color: var(--color-success);
+    border-radius: var(--radius-full);
+}
+
+.progress-bar-gold .unity-progress-bar__progress {
+    background-color: var(--color-gold);
+}
+
+/* ============================================================================
+   Top Bar / Header
+   ============================================================================ */
+.top-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.currency-display {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+}
+
+.currency-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: var(--spacing-sm);
+    border-radius: var(--radius-full);
+}
+
+.currency-value {
+    font-size: var(--font-md);
+    color: var(--color-text-primary);
+    -unity-font-style: bold;
+}
+
+/* ============================================================================
+   Stars
+   ============================================================================ */
+.stars-container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: var(--spacing-lg) 0;
+}
+
+.star {
+    width: 48px;
+    height: 48px;
+    margin: 0 var(--spacing-xs);
+    background-color: var(--color-bg-light);
+    border-radius: 50%;
+    transition: scale var(--transition-normal), background-color var(--transition-normal);
+}
+
+.star-earned {
+    background-color: var(--color-gold);
+}
+
+/* ============================================================================
+   Goals
+   ============================================================================ */
+.goals-container {
+    margin: var(--spacing-md) 0;
+}
+
+.goal-item {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.goal-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: var(--spacing-md);
+    background-color: var(--color-bg-light);
+    border-radius: var(--radius-md);
+}
+
+.goal-progress {
+    font-size: var(--font-md);
+    color: var(--color-text-primary);
+}
+
+.goal-complete {
+    background-color: rgba(34, 197, 94, 0.3);
+}
+
+/* ============================================================================
+   Powerups
+   ============================================================================ */
+.powerups-container {
+    flex-direction: row;
+    justify-content: center;
+    padding: var(--spacing-md);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.powerup-btn {
+    width: 64px;
+    height: 64px;
+    margin: 0 var(--spacing-sm);
+    background-color: var(--color-bg-medium);
+    border-radius: var(--radius-lg);
+    justify-content: center;
+    align-items: center;
+    border-width: 2px;
+    border-color: var(--color-primary);
+}
+
+.powerup-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.powerup-count {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    min-width: 20px;
+    height: 20px;
+    background-color: var(--color-danger);
+    border-radius: var(--radius-full);
+    font-size: var(--font-xs);
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+}
+
+/* ============================================================================
+   Combo Display
+   ============================================================================ */
+.combo-container {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40%;
+    justify-content: center;
+    align-items: center;
+}
+
+.combo-label {
+    font-size: var(--font-3xl);
+    color: var(--color-gold);
+    -unity-font-style: bold;
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: var(--color-bg-dark);
+}
+
+/* ============================================================================
+   Collection Grid
+   ============================================================================ */
+.collection-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: var(--spacing-md);
+}
+
+.animal-card {
+    width: 80px;
+    height: 100px;
+    margin: var(--spacing-xs);
+    background-color: var(--color-bg-medium);
+    border-radius: var(--radius-md);
+    justify-content: center;
+    align-items: center;
+    border-width: 2px;
+    transition: scale var(--transition-fast);
+}
+
+.animal-card:hover {
+    scale: 1.1 1.1;
+}
+
+.animal-card-locked {
+    opacity: 0.5;
+}
+
+.animal-image {
+    width: 60px;
+    height: 60px;
+}
+
+.tier-label {
+    font-size: var(--font-xs);
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xs);
+}
+
+/* ============================================================================
+   Toast Notification
+   ============================================================================ */
+.toast {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    translate: -50% 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    transition: opacity var(--transition-normal);
+}
+
+.toast-text {
+    font-size: var(--font-md);
+    color: var(--color-text-primary);
+}
+
+/* ============================================================================
+   Animations
+   ============================================================================ */
+@keyframes pulse {
+    0% { scale: 1 1; }
+    50% { scale: 1.1 1.1; }
+    100% { scale: 1 1; }
+}
+
+@keyframes bounce {
+    0% { translate: 0 0; }
+    50% { translate: 0 -10px; }
+    100% { translate: 0 0; }
+}
+
+@keyframes shake {
+    0%, 100% { translate: 0 0; }
+    25% { translate: -5px 0; }
+    75% { translate: 5px 0; }
+}
+
+.animate-pulse {
+    animation: pulse 1s infinite;
+}
+
+.animate-bounce {
+    animation: bounce 0.5s infinite;
+}
+
+.animate-shake {
+    animation: shake 0.3s;
+}

@@ -1,0 +1,21 @@
+{
+    "name": "AnimalMerge.Tests",
+    "rootNamespace": "AnimalMerge.Tests",
+    "references": [
+        "AnimalMerge.Core",
+        "AnimalMerge.Audio",
+        "AnimalMerge.Merge",
+        "AnimalMerge.Levels",
+        "AnimalMerge.Progression",
+        "AnimalMerge.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

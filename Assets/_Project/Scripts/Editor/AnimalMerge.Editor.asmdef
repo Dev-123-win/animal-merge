@@ -1,0 +1,21 @@
+{
+    "name": "AnimalMerge.Editor",
+    "rootNamespace": "AnimalMerge.Editor",
+    "references": [
+        "AnimalMerge.Core",
+        "AnimalMerge.Audio",
+        "AnimalMerge.Merge",
+        "AnimalMerge.Levels",
+        "AnimalMerge.Progression",
+        "AnimalMerge.UI"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

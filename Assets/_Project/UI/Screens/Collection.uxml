@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    
+    <Style src="project://database/Assets/_Project/UI/Styles/GlobalStyles.uss"/>
+    
+    <ui:VisualElement name="collection-screen" class="screen">
+        
+        <!-- Header -->
+        <ui:VisualElement style="flex-direction: row; align-items: center; padding: 16px; background-color: rgba(0,0,0,0.5);">
+            <ui:Button name="back-button" text="←" class="btn-icon"/>
+            <ui:Label text="Collection" class="title" style="margin-left: 16px; flex-grow: 1;"/>
+        </ui:VisualElement>
+        
+        <!-- Progress Bar -->
+        <ui:VisualElement style="padding: 16px;">
+            <ui:Label name="progress-label" text="0/50 Collected" class="text" style="margin-bottom: 8px;"/>
+            <ui:ProgressBar name="progress-bar" value="0" class="progress-bar progress-bar-gold"/>
+        </ui:VisualElement>
+        
+        <!-- Main Content -->
+        <ui:VisualElement style="flex-grow: 1; flex-direction: row;">
+            
+            <!-- Animal Grid -->
+            <ui:ScrollView style="flex-grow: 1; padding: 8px;">
+                <ui:VisualElement name="collection-grid" class="collection-grid"/>
+            </ui:ScrollView>
+            
+            <!-- Detail Panel -->
+            <ui:VisualElement name="detail-panel" style="width: 200px; padding: 16px; background-color: rgba(0,0,0,0.5); display: none;">
+                <ui:VisualElement name="detail-image" style="width: 120px; height: 120px; align-self: center; margin-bottom: 16px; background-color: #334155; border-radius: 12px;"/>
+                <ui:Label name="detail-name" text="Animal Name" class="subtitle" style="text-align: center;"/>
+                <ui:Label name="detail-tier" text="Tier 1" class="text-muted" style="text-align: center;"/>
+                <ui:Label name="detail-rarity" text="Common" class="text" style="text-align: center; margin-bottom: 16px;"/>
+                <ui:Label name="detail-description" text="Description goes here..." class="text" style="white-space: normal;"/>
+                <ui:Label name="detail-stats" text="Stats" class="text-muted" style="margin-top: 16px;"/>
+            </ui:VisualElement>
+            
+        </ui:VisualElement>
+        
+    </ui:VisualElement>
+    
+</ui:UXML>

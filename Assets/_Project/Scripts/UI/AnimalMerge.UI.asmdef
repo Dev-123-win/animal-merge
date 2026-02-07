@@ -1,0 +1,21 @@
+{
+    "name": "AnimalMerge.UI",
+    "rootNamespace": "AnimalMerge.UI",
+    "references": [
+        "AnimalMerge.Core",
+        "AnimalMerge.Audio",
+        "AnimalMerge.Merge",
+        "AnimalMerge.Levels",
+        "AnimalMerge.Progression",
+        "AnimalMerge.Monetization"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
